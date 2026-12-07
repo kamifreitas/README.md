@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saldão Total | Móveis e eletrodomésticos</title>
+<meta name="description" content="Veja móveis e eletrodomésticos com pequenas avarias, confira os preços e fale com a loja pelo WhatsApp.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="logo">Saldão <span class="tag">TOTAL</span></a>
+
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html" aria-current="page">Início</a>
+      <a href="produtos.html">Produtos</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="search-wrap">
+        <form class="search-form" id="search-form" role="search">
+          <label for="busca-produto" class="visually-hidden">Buscar produto</label>
+          <input type="search" id="busca-produto" name="busca" placeholder="Buscar produto...">
+          <button type="submit" aria-label="Buscar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </button>
+        </form>
+        <div class="search-preview" id="search-preview"></div>
+      </div>
+      <a class="btn btn--whats" href="#" data-produto="produtos em geral">
+        <span>Agendar no WhatsApp</span>
+      </a>
+      <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="marquee-bar">
+  <div class="marquee-track" id="marquee-track"></div>
+</div>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="kicker">Móveis e eletrodomésticos com desconto</span>
+        <h1>Móveis e eletrodomésticos por menos.</h1>
+        <p class="lede">
+          Aqui você encontra móveis e eletrodomésticos com riscos, amassados ou outras avarias.
+          Por isso, os preços são mais baixos. Confira os detalhes de
+          cada item no catálogo e, se quiser, venha ver pessoalmente.
+        </p>
+        <div class="hero-ctas">
+          <a href="produtos.html" class="btn btn--primary">Ver produtos</a>
+          <a href="contato.html" class="btn btn--ghost">Agendar visita</a>
+        </div>
+      </div>
+
+      <div class="hero-showcase">
+        <a class="hero-photo" id="hero-photo-link" href="produtos.html" target="_blank" rel="noopener">
+          <span class="badge-hoje">
+            <span class="eyebrow">Hoje</span>
+            <span class="valor" id="hero-badge-preco">Sofá a R$ 899</span>
+          </span>
+          <div class="foto-produto" id="hero-foto-produto"><span class="foto-indisponivel">Foto indisponível</span></div>
+          <h3 id="hero-nome-produto">Sofá 3 lugares retrátil</h3>
+          <div class="preco" id="hero-preco-produto">R$ 899</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section class="section section--tight">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Como funciona</span>
+        <h2>Como comprar na loja</h2>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <span class="num">01</span>
+          <h3>Veja o catálogo</h3>
+          <p>Consulte os modelos, os preços e as avarias dos produtos disponíveis.</p>
+        </div>
+        <div class="step">
+          <span class="num">02</span>
+          <h3>Fale pelo WhatsApp</h3>
+          <p>Tire suas dúvidas com a equipe e combine um horário para ir à loja.</p>
+        </div>
+        <div class="step">
+          <span class="num">03</span>
+          <h3>Confira na loja</h3>
+          <p>Veja o produto e a avaria pessoalmente antes de decidir se vai comprar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFÍCIOS -->
+  <section class="section section--tight">
+    <div class="wrap benefits">
+      <div>
+        <div class="stat">Preços <span>mais baixos por causa das avarias</span></div>
+      </div>
+
+      <ul class="benefit-list">
+        <li>
+          <div>
+            <h3>Avarias à vista</h3>
+            <p>Cada anúncio informa a avaria cadastrada do produto.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>Contato pelo WhatsApp</h3>
+            <p>Pergunte sobre os produtos e combine uma visita com a equipe.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>Loja física</h3>
+            <p>Você pode examinar o produto pessoalmente antes da compra.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="cta-strip">
+    <div class="wrap">
+      <div>
+        <h2>Quer conferir algum produto?</h2>
+        <p>Entre em contato e combine um horário para visitar a loja.</p>
+      </div>
+      <a href="contato.html" class="btn btn--primary">Agendar visita</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <div class="logo">Saldão <span class="tag">TOTAL</span></div>
+      <p class="small">Móveis e eletrodomésticos com pequenas avarias.</p>
+    </div>
+    <div class="cols">
+      <div>
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="produtos.html">Produtos</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Fale com a gente</h4>
+        <ul>
+          <li>WhatsApp: (45) 99999-9999</li>
+          <li>Seg. a sáb., 9h às 18h</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/produtos-data.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

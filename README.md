@@ -1,4 +1,4 @@
-# Saldão Total
+# Saldão Total (versão 2.8)
 
 ## 1. Introdução / Apresentação do problema
 
@@ -41,7 +41,7 @@ Assim, o cliente consegue explorar o catálogo, conferir os detalhes de cada pro
 - Apresentação da loja na página inicial, com produto em destaque sorteado a cada visita;
 - Vitrine completa de produtos, com filtro por categoria (móveis / eletrodomésticos);
 - Busca por produto no cabeçalho, disponível em todas as páginas, com preview dos resultados enquanto o cliente digita e redirecionamento para a vitrine filtrada;
-- Página individual para cada produto, mostrando o estado da avaria, fotos da avaria (quando cadastradas) e o preço;
+- Página individual para cada produto, mostrando o estado da avaria, fotos reais (quando cadastradas) e o preço;
 - Botão de WhatsApp em cada produto, já com uma mensagem pronta perguntando sobre aquele item específico;
 - Formulário de agendamento de visita (nome, telefone, data e horário) que monta a mensagem e abre o WhatsApp automaticamente;
 - Botão flutuante de WhatsApp presente em todas as páginas;
@@ -67,6 +67,21 @@ saldao-total/
         script.js         - funcionalidades e interações do site
 ```
 
+### Fotos dos produtos
+
+O projeto não acompanha fotos reais. Por isso, onde ainda não existe uma foto cadastrada aparece somente a mensagem **"Foto indisponível"**, sem emojis ou imagens geradas. As fotos adicionais só aparecem quando cadastradas.
+
+Para adicionar suas próprias imagens, coloque-as dentro de `img/` e edite o produto no arquivo `js/produtos-data.js`:
+
+```js
+foto: "img/sofa.jpg",
+avariaFotos: ["img/sofa-detalhe.jpg"],
+```
+
 ## Autores
 
 Gabriel Luiz Petry, Gabrielly Baungartner, Kamilly Freitas e Rafael Gomes.
+
+## Versão 2.8
+
+Textos revisados para ficarem mais diretos, sem frases publicitárias exageradas ou travessões longos nas páginas. Veja `ALTERACOES-2.8.md` para a lista de mudanças. O catálogo, o visual e as funções do site continuam os mesmos.

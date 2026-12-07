@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Produto | Saldão Total</title>
+<meta name="description" content="Confira o preço, a descrição da avaria e as informações de contato da loja.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="logo">Saldão <span class="tag">TOTAL</span></a>
+
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html">Início</a>
+      <a href="produtos.html">Produtos</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="search-wrap">
+        <form class="search-form" id="search-form" role="search">
+          <label for="busca-produto" class="visually-hidden">Buscar produto</label>
+          <input type="search" id="busca-produto" name="busca" placeholder="Buscar produto...">
+          <button type="submit" aria-label="Buscar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </button>
+        </form>
+        <div class="search-preview" id="search-preview"></div>
+      </div>
+      <a class="btn btn--whats" href="#" data-produto="produtos em geral">
+        <span>Agendar no WhatsApp</span>
+      </a>
+      <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="marquee-bar">
+  <div class="marquee-track" id="marquee-track"></div>
+</div>
+
+<main>
+  <section class="section section--tight">
+    <div class="wrap">
+      <!-- preenchido pelo script.js (initPaginaProduto) a partir de ?id= na URL -->
+      <div id="produto-detalhe"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <div class="logo">Saldão <span class="tag">TOTAL</span></div>
+      <p class="small">Móveis e eletrodomésticos com pequenas avarias.</p>
+    </div>
+    <div class="cols">
+      <div>
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="produtos.html">Produtos</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Fale com a gente</h4>
+        <ul>
+          <li>WhatsApp: (45) 99999-9999</li>
+          <li>Seg. a sáb., 9h às 18h</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/produtos-data.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
